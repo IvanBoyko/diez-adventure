@@ -1,5 +1,7 @@
 # Чёрный кот и птички / Black Cat and Birds
 
+**Source repository:** https://github.com/JaM-Quests/diez-adventure
+
 Standalone HTML5 Canvas game (v1.4). Catch 15 birds in each of eight levels:
 
 1. Birds flap in place.
